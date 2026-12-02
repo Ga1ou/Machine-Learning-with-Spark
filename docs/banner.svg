@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">ML with Spark</title>
+  <desc id="d">Banner: a scatter plot with a straight line fitted through the points, and a spark.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#D6E8EE"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+<g transform="rotate(-4 721 179)"><rect x="564" y="76" width="330" height="226" rx="18" fill="#1F3B3A" opacity="0.18"/><rect x="556" y="66" width="330" height="226" rx="18" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/><path d="M556 108 V84 Q556 66 574 66 H868 Q886 66 886 84 V108 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><text x="576" y="94" class="sans" font-size="16" font-weight="700" letter-spacing="2" fill="#FFFFFF">LINEAR REGRESSION</text><path d="M582 126 V270 H866" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><circle cx="590" cy="250" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="612" cy="226" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="636" cy="236" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="658" cy="204" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="684" cy="214" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="706" cy="184" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="730" cy="190" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="756" cy="160" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="780" cy="168" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="806" cy="138" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="832" cy="146" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><circle cx="854" cy="120" r="7" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><path d="M588 256 L860 118" stroke="#E86A4F" stroke-width="6" stroke-linecap="round"/></g><path d="M930 70 l10 34 l34 10 l-34 10 l-10 34 l-10 -34 l-34 -10 l34 -10 z" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYSPARK · JUPYTER NOTEBOOK</text>
+    <text x="62" y="166" class="serif" font-size="46" font-weight="700" fill="#1F3B3A">ML with Spark</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">用 Spark 訓練線性迴歸模型</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="86" height="34" rx="17" fill="#F6DCD2"/><text x="107" y="256" text-anchor="middle" fill="#1F3B3A">線性迴歸</text><rect x="162" y="234" width="86" height="34" rx="17" fill="#CFE6DC"/><text x="205" y="256" text-anchor="middle" fill="#1F3B3A">PySpark</text><rect x="260" y="234" width="95" height="34" rx="17" fill="#D6E8EE"/><text x="308" y="256" text-anchor="middle" fill="#1F3B3A">Notebook</text></g>
+  </g>
+</svg>
